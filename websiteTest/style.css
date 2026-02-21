@@ -1,0 +1,361 @@
+.texto-biografia {
+    font-style: italic;
+    font-weight: bold;
+    font-size: large;
+    size: 20;
+}
+
+.biografia-content {
+    font-family: 'Arial', sans-serif;
+    color: #3e3a3a;
+    line-height: 1.3;
+    margin: 20px;
+}
+
+.frase-pronta {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 25px;
+    background-color: #29212145;
+}
+
+.social-media-introducion {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 19px;
+    font-style: oblique;
+    padding-bottom: 20px;
+}
+
+.instagram-button {
+    border: none;
+    margin: auto;
+    border-radius: 20px;
+    background-color: #fb15978f;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    padding-bottom: 13px;
+    padding-top: 13px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-right: 20px;
+    margin-left: 20px;
+
+}
+
+.instagram-button:hover {
+    opacity: 0.8;
+}
+
+.instagram-button:active {
+    opacity: 1;
+    background-color: #ff00908f;
+    color: white;
+}
+
+.facebook-button {
+    color: black;
+    margin: auto;
+    border-radius: 20px;
+    font-size: 20px;
+    background-color: rgba(0, 0, 255, 0.565);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    align-self: center;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding-bottom: 13px;
+    padding-top: 13px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.facebook-button :hover {
+    opacity: 0.7;
+}
+
+.facebook-button:active {
+    opacity: 1;
+    background-color: rgba(0, 0, 111, 0.565);
+    color: white
+}
+
+.frase-pre-cavalo {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.cavalo-image {
+    height: 400px;
+    width: 300px;
+    object-fit: cover;
+    align-items: center;
+    border-radius: 100px;
+    padding-bottom: 20px;
+    display: block;
+    margin: auto;
+
+}
+
+.google-image {
+    display: block;
+    margin: 0 auto;
+}
+
+.input-field {
+    padding-top: 0px;
+    border-radius: 30px;
+    width: 700px;
+    height: 50px;
+    display: block;
+    margin: 0 auto;
+    font-size: 16px;
+    padding-left: 20px;
+    border: 2px solid #0000006b;
+    box-shadow: none;
+    outline: none;
+    margin-bottom: 50px;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.name-row {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+
+}
+
+.first-name-input {
+    height: 30px;
+    width: 120px;
+    border-radius: 8px;
+    border: 2px solid #0000002b;
+}
+
+.last-name-input {
+    height: 30px;
+    width: 120px;
+    border-radius: 8px;
+    border: 2px solid #0000002b;
+}
+
+.email-input {
+    height: 30px;
+    width: 252px;
+    border-radius: 8px;
+    border: 2px solid #0000002d;
+}
+
+.sign-input {
+    height: 40px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.294);
+    color: white;
+    font-size: 15px;
+    background-color: rgb(63, 138, 219);
+    transition: 400ms;
+
+}
+
+.sign-input:hover {
+    opacity: 0.85;
+}
+
+.sign-input:active {
+    opacity: 1;
+}
+
+.uber-form {
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.request-p {
+    font-size: 30px;
+    margin-bottom: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.location-row {
+    justify-content: center;
+    gap: 2px;
+    margin-bottom: 15px;
+    margin-top: 1px;
+}
+
+.pickup-location {
+    height: 30px;
+    width: 250px;
+    display: block;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    background-color: rgba(186, 184, 184, 0.236);
+    border: none;
+    font-size: 12px;
+}
+
+.destination-location {
+    height: 30px;
+    width: 250px;
+    display: block;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 15px;
+    margin-top: 10px;
+    background-color: rgba(186, 184, 184, 0.236);
+    border: none;
+    font-size: 12px;
+}
+
+.uber-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    margin-top: 0;
+}
+
+.request-button {
+    background-color: black;
+    color: white;
+    height: 40px;
+    width: 100px;
+    margin-right: 5px;
+    border: none;
+}
+
+.request-button:hover {
+    opacity: 0.75;
+
+}
+
+.schedule-button {
+    height: 42px;
+    width: 130px;
+    font-size: 12px;
+    border: none;
+    background-color: #3e3a3a33;
+}
+
+.schedule-button:hover {
+    opacity: 0.75;
+
+}
+
+.youtube-music {
+    height: 100px;
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.88);
+    margin-top: 80px;
+    display: block;
+    border: none;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 12px;
+}
+
+.title-youtube {
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-left: 15px;
+}
+
+.content-youtube {
+    color: gray;
+    margin-left: 5px;
+}
+
+.friends-row {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.friend-box {
+    display: flex;
+    height: 230px;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(222, 216, 216);
+    border-radius: 2px;
+    width: 140px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18), 0 1.5px 3px rgba(0, 0, 0, 0.12);
+    transform: perspective(400px) rotateX(3deg);
+    transition: box-shadow 0.3s, transform 0.3s;
+
+
+}
+
+.foto-gatos {
+    margin-top: 0;
+    min-height: 140px;
+    width: 140px;
+    margin-bottom: 12px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.cat-name {
+    margin-left: 0;
+    margin-bottom: 2px;
+    align-self: flex-start;
+    padding-left: 8px;
+    margin-top: 1px;
+}
+
+.mutual-friends {
+    margin-top: 1px;
+    font-size: 15px;
+    color: rgba(7, 7, 7, 0.452);
+    align-self: flex-start;
+    margin-left: 10px;
+    margin-bottom: 0;
+}
+
+.add-button {
+    color: white;
+    background-color: rgb(0, 98, 255);
+    border: none;
+    height: 35px;
+    width: 80px;
+    border-radius: 3px;
+    margin-top: 6px;
+    align-self: flex-start;
+    margin-left: 8px;
+    margin-bottom: 5px;
+    transition: 0.800;
+
+}
+
+.add-button:hover {
+    opacity: 0.8;
+}
+
+.add-button:active {
+    color: rgb(0, 98, 255);
+    background-color: white;
+
+}
+
+.youtube-leftBar {
+    background-color: black;
+    height: 700px;
+    width: 80px;
+    margin-top: 100px;
+
+}

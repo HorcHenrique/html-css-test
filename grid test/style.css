@@ -1,0 +1,15 @@
+body {
+    background-color: black;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.grid-div {
+    height: 400px;
+    width: 300px;
+    background-color: white;
+
+}
